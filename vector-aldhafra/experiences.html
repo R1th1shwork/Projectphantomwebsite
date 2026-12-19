@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e7">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Explore ways to experience the coast, oasis and desert of Al Dhafra.">
+  <title>Experiences — Vector</title>
+  <link rel="stylesheet" href="vector-concept.css?v=56">
+  <link rel="icon" type="image/png" href="public/img/vector-logo.png?v=2">
+  <style>
+    /* Narrow phones: stack filter fields so every option label fits */
+    @media (max-width: 760px) {
+      .filter-field { min-width: 0; }
+      .filter-field select { min-width: 0; max-width: 100%; }
+    }
+    @media (max-width: 560px) {
+      .search-panel { grid-template-columns: 1fr; }
+      .search-panel .button { grid-column: auto; }
+      .filter-field select { padding-right: 1.5rem; }
+    }
+  </style>
+</head>
+<body class="experience-page">
+  <div class="uae-ribbon" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="vector-concept.html" aria-label="Vector home">
+      <img class="vector-logo" src="public/img/vector-logo.png?v=2" alt="" width="36" height="36">
+      <span class="brand-name">VECTOR</span>
+      <span class="brand-by">by Project Phantom</span>
+      <span class="brand-arabic arabic" lang="ar">الظفرة · أبوظبي</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="discover.html">Discover</a>
+      <a href="experiences.html" aria-current="page">Experiences</a>
+      <a href="shop-local.html">Marketplace</a>
+      <a href="for-locals.html">Sellers</a>
+      <details class="nav-more">
+        <summary aria-label="All sections and contact">...</summary>
+        <div class="more-menu">
+          <a href="discover.html">Discover</a>
+          <a href="experiences.html" aria-current="page">Experiences</a>
+          <a href="shop-local.html">Marketplace</a>
+          <a href="for-locals.html">Sellers</a>
+          <a href="for-visitors.html">For visitors</a>
+          <a href="impact.html">Our impact</a>
+          <a href="how-vector-works.html">How Vector works</a>
+          <div class="menu-divider" role="separator"></div>
+          <a class="menu-contact" href="mailto:founder@projectphantom.com">Contact: founder@projectphantom.com</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="page-masthead wrap" aria-labelledby="experiences-title">
+      <div><p class="eyebrow">Coast · oasis · desert</p><h1 id="experiences-title">Three landscapes, each with its own story.</h1></div>
+      <p>Explore ways to experience the coast, oasis and desert with local people who know the place.</p>
+    </section>
+    <form class="search-panel experience-search" id="experience-filters" role="search" aria-label="Filter experiences">
+      <div class="filter-field">
+        <label for="town-filter">Where</label>
+        <select id="town-filter">
+          <option value="all">All places</option>
+          <option value="al-mirfa">Al Mirfa · المرفأ</option>
+          <option value="ghayathi">Ghayathi · غياثي</option>
+          <option value="liwa">Liwa · ليوا</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="type-filter">What interests you?</label>
+        <select id="type-filter">
+          <option value="all">All experiences</option>
+          <option value="coast">Coast & nature</option>
+          <option value="oasis">Oasis & date palms</option>
+          <option value="desert">Desert landscapes</option>
+        </select>
+      </div>
+      <button class="button" id="explore-button" type="submit">Show experiences</button>
+    </form>
+    <p class="field-note experience-access-note"><strong>Illustrative hosted walk fee:</strong> AED 100 per person for experiences listed below. This concept site does not collect payment. The fee is for the hosted experience only; Vector does not sell tickets or passes for entering a region. Confirm availability and meeting details with the host before travelling.</p>
+<section class="section wrap" id="experiences" aria-labelledby="experiences-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow" style="color:var(--rust)">Ways to experience Al Dhafra</p>
+          <h2>Experiences in Al Dhafra</h2>
+        </div>
+        <p>Each experience starts with a landscape. Local hosts shape the details, timing and visitor arrangements.</p>
+      </div>
+      <p class="filter-count" id="filter-count" aria-live="polite">Showing all 4 experiences.</p>
+      <div class="cards" id="experience-cards">
+        <a class="card experience-card" href="experience-details.html?experience=e1" aria-label="Explore Al Mirfa: Along the mangrove boardwalk" data-town="al-mirfa" data-kind="coast">
+          <div class="card-image"><img src="public/img/al-mugheirah-mangroves.jpg" alt="Mangrove boardwalk at Al Mugheirah Bay in Al Mirfa"><span class="visual-label">Al Mugheirah Bay</span></div>
+            <div class="card-body">
+          <div class="card-kicker"><span class="region-link">Al Mirfa · Coast <span aria-hidden="true">→</span></span></div>
+              <h3>Along the mangrove boardwalk</h3>
+              <p>A slow walk at Al Mugheirah Bay, with room to notice the plants, tidal water and birdlife along the shore.</p>
+              <div class="card-meta"><span>Coast &amp; nature · Al Mirfa</span><span class="experience-fee">AED 100 <small>per person</small></span></div>
+            </div>
+        </a>
+        <a class="card experience-card" href="experience-details.html?experience=e4" aria-label="Explore Liwa: Under the date palms" data-town="liwa" data-kind="oasis">
+          <div class="card-image"><img src="public/img/liwa-oasis-palms.jpg" alt="Date palm groves and dunes in Liwa Oasis"><span class="visual-label">Liwa Oasis</span></div>
+            <div class="card-body">
+              <div class="card-kicker"><span class="region-link">Liwa · Oasis <span aria-hidden="true">→</span></span></div>
+              <h3>Under the date palms</h3>
+              <p>A visit to learn how oasis life, date cultivation and water are connected, guided by someone who knows the place.</p>
+              <div class="card-meta"><span>Oasis &amp; date palms · Liwa</span><span class="experience-fee">AED 100 <small>per person</small></span></div>
+            </div>
+        </a>
+        <a class="card experience-card" href="experience-details.html?experience=e5" aria-label="Explore Liwa: Reading the desert road" data-town="liwa" data-kind="desert">
+          <div class="card-image"><img src="public/img/liwa-desert-dunes.jpg" alt="Road curving beside the dunes in Liwa, Abu Dhabi"><span class="visual-label">Liwa · Abu Dhabi</span></div>
+            <div class="card-body">
+              <div class="card-kicker"><span class="region-link">Liwa · Desert <span aria-hidden="true">→</span></span></div>
+              <h3>Reading the desert road</h3>
+              <p>A guided landscape introduction that connects the dune edge, oasis and long distances of the Empty Quarter.</p>
+              <div class="card-meta"><span>Desert landscapes · Liwa</span><span class="experience-fee">AED 100 <small>per person</small></span></div>
+            </div>
+        </a>
+        <a class="card experience-card" href="experience-details.html?experience=e3" aria-label="Explore Ghayathi: A day shaped by the land" data-town="ghayathi" data-kind="oasis">
+          <div class="card-image"><img src="public/img/place-ghayathi.jpg" alt="A date palm farm with irrigation channels near Ghayathi"><span class="visual-label">Ghayathi</span></div>
+          <div class="card-body">
+            <div class="card-kicker"><span class="region-link">Ghayathi · Inland <span aria-hidden="true">→</span></span></div>
+            <h3>A day shaped by the land</h3>
+            <p>An introduction to inland life, shared by a local host and built around what they choose to show.</p>
+            <div class="card-meta"><span>Inland life · Ghayathi</span><span class="experience-fee">AED 100 <small>per person</small></span></div>
+          </div>
+        </a>
+        <p class="empty-state" id="empty-state">No experiences match those filters. Try another place or category.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid wrap">
+      <div class="footer-brand-col">
+        <a class="footer-brand" href="vector-concept.html"><img class="vector-logo" src="public/img/vector-logo.png?v=2" alt="" width="30" height="30"><strong>VECTOR</strong><span>by Project Phantom</span></a>
+        <p>A guide to Al Dhafra's coast, date palm oases and desert, told through the people, places and work rooted there.</p>
+        <p class="footer-location">Al Dhafra, Abu Dhabi, UAE · <span class="arabic" lang="ar">الظفرة، أبوظبي، الإمارات</span></p>
+      </div>
+      <nav class="footer-col" aria-label="Footer sections">
+        <p class="footer-heading">Sections</p>
+        <a href="discover.html">Discover</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="shop-local.html">Marketplace</a>
+        <a href="for-locals.html">Sellers</a>
+      </nav>
+      <nav class="footer-col" aria-label="More pages and contact">
+        <p class="footer-heading">More</p>
+        <a href="for-visitors.html">For visitors</a>
+        <a href="impact.html">Our impact</a>
+        <a href="how-vector-works.html">How Vector works</a>
+        <a href="mailto:founder@projectphantom.com">Contact us</a>
+      </nav>
+    </div>
+    <div class="footer-bottom wrap">
+      <p>© 2026 Vector · A Project Phantom project</p>
+      <p>Al Dhafra, Abu Dhabi, UAE</p>
+    </div>
+    <div class="footer-credits wrap">
+      <details class="image-credits"><summary>Image credits</summary><p>Al Mugheirah Bay mangroves: Josephyousry, <a href="https://commons.wikimedia.org/wiki/File:Al_Marfa_Mangrove_at_Al_Mugheirah_Bay_-_Abu_Dhabi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; Liwa dunes: JSPhotography2016, <a href="https://commons.wikimedia.org/wiki/File:Liwa_Desert_Dune.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; Liwa palms: Josephyousry, <a href="https://commons.wikimedia.org/wiki/File:Liwa_Oasis_palm_trees_with_the_desert_view.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images resized and cropped in layout. Ghayathi picture: Vector artwork.</p></details>
+    </div>
+  </footer>
+
+  <script src="vector-concept.js?v=29" defer></script>
+  <script src="cookie-consent.js?v=4" defer></script>
+</body>
+</html>
